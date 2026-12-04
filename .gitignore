@@ -1,0 +1,18 @@
+﻿# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+.gitattributes
+
+# Secrets
+.env
+.env.local
+*.local
+
+# Logs / misc
+*.log
+
+# Database folder is not published (schema is provided as Cinesmart_database_schema.sql)
+Database/
