@@ -4,7 +4,6 @@
 .vscode/
 .DS_Store
 Thumbs.db
-.gitattributes
 
 # Secrets
 .env
